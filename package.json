@@ -1,0 +1,34 @@
+{
+  "name": "magpie-agent-dsh-uncensored",
+  "version": "0.1.0",
+  "description": "Magpie Agent plugin for DeepSeek Harness Uncensored (~/.dsh-uncensored)",
+  "type": "module",
+  "main": "./main.mjs",
+  "magpie": {
+    "agent": "./agent.js"
+  },
+  "files": [
+    "agent.js",
+    "main.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "magpie-agent",
+    "deepseek-harness",
+    "deepseek-harness-uncensored",
+    "dshu"
+  ],
+  "author": "Morsred",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Morsred/magpie-agent-dsh-uncensored.git"
+  },
+  "homepage": "https://github.com/Morsred/magpie-agent-dsh-uncensored#readme",
+  "bugs": {
+    "url": "https://github.com/Morsred/magpie-agent-dsh-uncensored/issues"
+  }
+}
