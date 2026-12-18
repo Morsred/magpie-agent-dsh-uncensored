@@ -1,6 +1,6 @@
 {
   "name": "magpie-agent-dsh-uncensored",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Magpie Agent plugin for DeepSeek Harness Uncensored (~/.dsh-uncensored)",
   "type": "module",
   "main": "./main.mjs",
@@ -16,9 +16,13 @@
   "files": [
     "agent.js",
     "main.mjs",
+    "sync.mjs",
     "README.md",
     "LICENSE"
   ],
+  "scripts": {
+    "test": "bun test"
+  },
   "keywords": [
     "magpie",
     "magpie-plugin",
